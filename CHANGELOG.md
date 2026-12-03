@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 
+### Changed
+
+- Document the `splitItem` prop of `minicart-product-list` in the README.
+- Add a link to the source code and fix style issues and invalid JSON examples in the README.
+
 ## [2.69.0] - 2026-09-22
 
 ### Added
